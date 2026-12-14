@@ -663,6 +663,28 @@
   /* GitHub Pages: страница занимает весь экран, фон стола до самого низа */
   html { background: #3b2f2a; }
   body { min-height: 100vh; }
+
+  /* Подвал: кнопка «НАЗАД» и ссылка «Оставить отзыв» */
+  .site-foot { display: flex; flex-direction: column; align-items: center; gap: 16px; margin: 28px 0 12px; }
+  .back-btn {
+    display: inline-block;
+    padding: 11px 38px;
+    background: #000;
+    color: #fff;
+    text-decoration: none;
+    font-family: "Oswald", Arial, sans-serif;
+    font-size: 1.05rem;
+    letter-spacing: .12em;
+  }
+  .back-btn:hover { background: #222; }
+  .review-link {
+    color: #fff;
+    text-decoration: underline;
+    font-family: "Oswald", Arial, sans-serif;
+    font-size: 1rem;
+  }
+  .review-link:hover { opacity: .8; }
+  .back-btn:focus-visible, .review-link:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
 </style>
 </head>
 <body>
@@ -1199,6 +1221,12 @@
     <span class="num" id="num"></span>
     <button type="button" id="next">Дальше →</button>
   </div>
+
+  <!-- ПОДВАЛ: ссылки под нижней панелью -->
+  <footer class="site-foot">
+    <a class="back-btn" href="https://sites.google.com/view/chaika-na-korable/%D1%82%D0%B5%D0%BA%D1%83%D1%89%D0%B8%D0%B5-%D0%B8%D0%B3%D1%80%D1%8B">НАЗАД</a>
+    <a class="review-link" href="https://docs.google.com/forms/d/e/1FAIpQLSfEL7EglC2kznL4DyH2e_4TKMQKpgP6JS-ML7fyX0ZNzA-CHA/viewform" target="_blank" rel="noopener">Оставить отзыв</a>
+  </footer>
 </div>
 <div class="lightbox" id="lightbox"></div>
 <script>
